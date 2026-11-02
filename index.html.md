@@ -38,7 +38,7 @@ Finding, selecting and copying addresses is free. Some features (such as exporti
 When the Pro licence feature is active:
 
 - Clicking **Upgrade** opens the checkout page of **ExtensionPay** (extensionpay.com), which uses **Stripe** to process payments. ExtensionPay and Stripe collect the information needed to take payment and manage your licence, such as your email address and payment details. **The developer does not receive or store your card details.**
-- To check whether your licence is active, the extension contacts ExtensionPay's servers. ExtensionPay assigns an anonymous identifier to your installation, which is kept in the extension's local storage.
+- To check whether your licence is active, the extension contacts ExtensionPay's servers. ExtensionPay assigns an anonymous identifier to your installation, which is kept in your browser's extension storage. If you use browser sync, this identifier may be synced by your browser between your own signed-in devices, so your Pro licence follows you.
 - This licence check is the only communication the extension makes with an outside server.
 
 Please read the privacy policies of [Stripe](https://stripe.com/privacy) and ExtensionPay (extensionpay.com) for how they handle your data.

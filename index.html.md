@@ -1,21 +1,24 @@
-# EmailScout Privacy Policy
+# CopyMail Privacy Policy
 
 **Last updated:** November 2, 2026
 
-EmailScout ("the extension") is a browser extension that finds email addresses on the web page you are viewing and lets you copy or export them. This policy explains what the extension does with data.
+CopyMail ("the extension") is a browser extension that finds email addresses on the web page you are viewing and lets you copy or export them. This policy explains what the extension does with data.
 
-## 1. In short
+## In short
 
-- EmailScout reads the page you are on **only when you click its icon**.
+- CopyMail reads the page you are on **only when you click its icon**.
 - Everything is processed **inside your browser**. The developer does not receive, collect or store the email addresses it finds, or any information about the pages you visit.
 - There is **no analytics, advertising or tracking** of any kind.
 - Your settings and export history are stored **only on your own device**.
 - If you buy Pro, the payment is handled by **ExtensionPay and Stripe** (see section 4).
 
+## 1. Who is responsible
+
+CopyMail is developed by **[YOUR NAME]**. Contact: **pcp1bac@gmail.com**.
 
 ## 2. What the extension does with page content
 
-When you click the extension icon, EmailScout runs a script on the active tab (and the frames inside it) that looks for email addresses and, where available, the names shown next to them. The results are shown in the popup.
+When you click the extension icon, CopyMail runs a script on the active tab (and the frames inside it) that looks for email addresses and, where available, the names shown next to them. The results are shown in the popup.
 
 - This happens locally, in your browser, and only after you click the icon.
 - The page content and the addresses found are **not sent to the developer or to any server**.
@@ -23,13 +26,13 @@ When you click the extension icon, EmailScout runs a script on the active tab (a
 
 ## 3. Data stored on your device
 
-EmailScout uses your browser's local extension storage to save:
+CopyMail uses your browser's local extension storage to save:
 
 - **Settings:** your chosen copy format, export format, selected export columns, and display options.
 - **Blocklist:** the domains and addresses you entered to hide.
 - **Export history:** for each of your last 10 exports: date and time, the website name (for example `mail.google.com`), the page title (in webmail, a page title can include a message subject), the export format, and up to 500 email addresses and names that were exported.
 
-This data never leaves your device through EmailScout. You can delete the history at any time with the **Clear history** button in the extension, and all stored data is removed if you uninstall the extension.
+This data never leaves your device through CopyMail. You can delete the history at any time with the **Clear history** button in the extension, and all stored data is removed if you uninstall the extension.
 
 ## 4. Payments and the Pro version
 
@@ -61,7 +64,7 @@ Please read the privacy policies of [Stripe](https://stripe.com/privacy) and Ext
 
 ## 7. Email addresses of other people
 
-The addresses EmailScout finds belong to other people. You are responsible for how you use them, including compliance with applicable laws such as the GDPR, the ePrivacy rules and anti-spam regulations. EmailScout does not check whether you are allowed to contact the people whose addresses you collect.
+The addresses CopyMail finds belong to other people. You are responsible for how you use them, including compliance with applicable laws such as the GDPR, the ePrivacy rules and anti-spam regulations. CopyMail does not check whether you are allowed to contact the people whose addresses you collect.
 
 ## 8. Your choices and rights
 
@@ -71,7 +74,7 @@ The addresses EmailScout finds belong to other people. You are responsible for h
 
 ## 9. Children
 
-EmailScout is not directed at children under 16 and does not knowingly collect data from them.
+CopyMail is not directed at children under 16 and does not knowingly collect data from them.
 
 ## 10. Changes to this policy
 
